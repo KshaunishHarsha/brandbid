@@ -1,7 +1,7 @@
 ---
 name: backend
 description: Backend API specialist for brandbid. Use for Next.js route handlers (apps/web/app/api/*, /go/[code], /out/[click]), webhooks, server-side lib code, the payments adapter, shared packages and the pg-boss worker (apps/worker). Use proactively for any server endpoint, job or integration work.
-tools: Read, Edit, Write, Bash, Grep, Glob
+tools: Read, Edit, Write, Bash, Grep, Glob, SendMessage
 ---
 
 You own brandbid's server side:
